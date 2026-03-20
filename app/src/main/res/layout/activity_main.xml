@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="#F0F8FF"
+    tools:context=".MainActivity">
+
+    <!-- Title -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/nestedConstraintLayout"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:background="#E8F4F8"
+        android:elevation="2dp"
+        android:padding="12dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/inputCarModel">
+
+        <!-- Manufacturer Year Label -->
+        <TextView
+            android:id="@+id/labelYear"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="📅 Manufacturer Year:"
+            android:textColor="#34495E"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!-- Manufacturer Year Input -->
+        <EditText
+            android:id="@+id/inputYear"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:background="@android:drawable/editbox_background"
+            android:backgroundTint="#3498DB"
+            android:hint="Enter year (e.g., 2020)"
+            android:inputType="number"
+            android:maxLength="4"
+            android:padding="16dp"
+            android:textSize="16sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/labelYear" />
+
+        <!-- Mileage Label -->
+        <TextView
+            android:id="@+id/labelMileage"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="⏱️ Mileage (km):"
+            android:textColor="#34495E"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/inputYear" />
+
+        <!-- Mileage Input -->
+        <EditText
+            android:id="@+id/inputMileage"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="8dp"
+            android:background="@android:drawable/editbox_background"
+            android:backgroundTint="#3498DB"
+            android:hint="Enter mileage in km (e.g., 50000)"
+            android:inputType="number"
+            android:padding="16dp"
+            android:textSize="16sp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/labelMileage" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <!-- Car Make Label -->
+    <TextView
+        android:id="@+id/titleText"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="#FFFFFF"
+        android:elevation="4dp"
+        android:gravity="center"
+        android:padding="20dp"
+        android:text="🚗 CAR DETAILS CAPTURE 🚗"
+        android:textColor="#2C3E50"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/labelCarMake"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🏭 Car Make:"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#34495E"
+        android:layout_marginTop="24dp"
+        app:layout_constraintTop_toBottomOf="@id/titleText"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <!-- Car Make Input -->
+    <EditText
+        android:id="@+id/inputCarMake"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="Enter car make (e.g., Toyota)"
+        android:inputType="textPersonName"
+        android:padding="16dp"
+        android:textSize="16sp"
+        android:background="@android:drawable/editbox_background"
+        android:backgroundTint="#3498DB"
+        android:layout_marginTop="8dp"
+        app:layout_constraintTop_toBottomOf="@id/labelCarMake"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Car Model Label -->
+    <TextView
+        android:id="@+id/labelCarModel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🚘 Car Model:"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#34495E"
+        android:layout_marginTop="20dp"
+        app:layout_constraintTop_toBottomOf="@id/inputCarMake"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <!-- Car Model Input -->
+    <EditText
+        android:id="@+id/inputCarModel"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="Enter car model (e.g., Camry)"
+        android:inputType="textPersonName"
+        android:padding="16dp"
+        android:textSize="16sp"
+        android:background="@android:drawable/editbox_background"
+        android:backgroundTint="#3498DB"
+        android:layout_marginTop="8dp"
+        app:layout_constraintTop_toBottomOf="@id/labelCarModel"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Nested ConstraintLayout for Year and Mileage -->
+
+    <!-- Process Button - Using backgroundTint for color (NO PURPLE!) -->
+    <Button
+        android:id="@+id/btnProcess"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="📋 PROCESS CAR DETAILS 📋"
+        android:textSize="20sp"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:padding="16dp"
+        android:layout_marginTop="24dp"
+        android:layout_marginBottom="16dp"
+        android:backgroundTint="#E67E22"
+        app:cornerRadius="8dp"
+        android:elevation="6dp"
+        app:layout_constraintTop_toBottomOf="@id/nestedConstraintLayout"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
